@@ -32,13 +32,7 @@ The program creates a shuffled encryption key and uses it to replace each suppor
    cd encryption-program
    ```
 
-3. Make sure the import statement in your Python file is correct:
-
-   ```python
-   from random import shuffle
-   ```
-
-4. Run the program:
+3. Run the program:
 
    ```bash
    python encryption_program.py
