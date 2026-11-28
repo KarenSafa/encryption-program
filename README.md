@@ -23,13 +23,13 @@ The program creates a shuffled encryption key and uses it to replace each suppor
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+   git clone https://github.com/KarenSafa/encryption-program.git
    ```
 
 2. Navigate to the project directory:
 
    ```bash
-   cd YOUR_REPOSITORY
+   cd encryption-program
    ```
 
 3. Make sure the import statement in your Python file is correct:
@@ -41,10 +41,8 @@ The program creates a shuffled encryption key and uses it to replace each suppor
 4. Run the program:
 
    ```bash
-   python main.py
+   python encryption_program.py
    ```
-
-   Replace `main.py` with your actual Python file name if it is different.
 
 ## How to Use
 
